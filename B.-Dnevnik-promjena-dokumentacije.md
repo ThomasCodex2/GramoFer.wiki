@@ -26,4 +26,5 @@
 | 0.7.4  | Dodavanje tablice aktivnosti | Tomislav Peraković | 15.11.2024. |
 | 0.7.5  | Ažuriran dnevnik promjena dokumentacije | Sami Perković | 15.11.2024. |
 | 1.0.1  | Ažuriran opis projektnog zadatka i baza podataka| Sami Perković | 12.1.2024. |
+| 1.0.2  | Ažuriran raspored dokumentacije| Sami Perković | 12.1.2024. |
 
