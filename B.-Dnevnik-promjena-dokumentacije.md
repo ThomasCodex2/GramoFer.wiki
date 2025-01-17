@@ -28,4 +28,5 @@
 | 1.0.1  | Ažuriran opis projektnog zadatka i baza podataka, ažuriran raspored dokumentacije| Sami Perković | 12.1.2024. |
 | 1.0.2  | Ažuriran opis projektnog zadatka, dodan dijagram stanja| Sami Perković | 13.1.2024. |
 | 1.0.3  | Dodan dijagram stanja i dijagram aktivnosti| Sami Perković | 14.1.2024. |
+| 1.0.3  | Dodan dijagram aktivnosti, ažurirana baza podataka| Sami Perković | 15.1.2024. |
 
