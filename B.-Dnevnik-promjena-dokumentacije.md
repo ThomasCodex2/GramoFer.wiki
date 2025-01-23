@@ -26,7 +26,8 @@
 | 0.7.4  | Dodavanje tablice aktivnosti | Tomislav Peraković | 15.11.2024. |
 | 0.7.5  | Ažuriran dnevnik promjena dokumentacije | Sami Perković | 15.11.2024. |
 | 1.0.1  | Ažuriran opis projektnog zadatka i baza podataka, ažuriran raspored dokumentacije| Sami Perković | 12.1.2024. |
-| 1.0.2  | Ažuriran opis projektnog zadatka, dodan dijagram stanja| Sami Perković | 13.1.2024. |
-| 1.0.3  | Dodan dijagram stanja i dijagram aktivnosti| Sami Perković | 14.1.2024. |
-| 1.0.4  | Dodan dijagram aktivnosti, ažurirana baza podataka| Sami Perković | 15.1.2024. |
-| 1.0.5  | Dodan dijagram komponenti | Sami Perković | 23.1.2024. |
+| 1.1  | Ažuriran opis projektnog zadatka, dodan dijagram stanja| Sami Perković | 13.1.2024. |
+| 1.2  | Dodan dijagram stanja i dijagram aktivnosti| Sami Perković | 14.1.2024. |
+| 1.3  | Dodan dijagram aktivnosti, ažurirana baza podataka| Sami Perković | 15.1.2024. |
+| 1.4  | Dodan dijagram komponenti | Sami Perković | 23.1.2024. |
+| 1.5  | Dodan dijagram razmještaja | Sami Perković | 24.1.2024. |
