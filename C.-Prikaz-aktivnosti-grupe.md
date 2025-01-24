@@ -94,6 +94,82 @@
 > > Deployment na Azure VM
 > > 
 >
+8. sastanak
+> Datum: 3.1.2025.
+>
+> Trajanje: 1.5h
+>
+> Prisustvovali: 
+> > A.Omeragić, L.Kasunić, S.Perković, T.Peraković, J.Rončević, K.Kozomara, J.Galić
+>
+> Teme sastanaka: 
+> > Planiranje daljnjeg razvoja projekta
+
+9. sastanak
+> Datum: 10.1.2025.
+>
+> Trajanje: 2h
+>
+> Prisustvovali: 
+> > A.Omeragić, L.Kasunić, S.Perković
+>
+> Teme sastanaka: 
+> > Revizija baze podataka, ponovna podjela poslova
+
+10. sastanak
+> Datum: 11.1.2025.
+>
+> Trajanje: 2h
+>
+> Prisustvovali: 
+> > T.Peraković, K.Kozomara, J.Galić
+>
+> Teme sastanaka: 
+> > Zajednički rad na frontendu
+
+11. sastanak
+> Datum: 17.1.2025.
+>
+> Trajanje: 2h
+>
+> Prisustvovali: 
+> > A.Omeragić, L.Kasunić, S.Perković, T.Peraković, K.Kozomara, J.Galić
+>
+> Teme sastanaka: 
+> > Zajednički rad na frontendu i bekendu
+
+11. sastanak
+> Datum: 18.1.2025.
+>
+> Trajanje: 2h
+>
+> Prisustvovali: 
+> > S.Perković, J.Rončević
+>
+> Teme sastanaka: 
+> > Revizija podjele rada na dokumentaciji
+
+12. sastanak
+> Datum: 19.1.2025.
+>
+> Trajanje: 2.5h
+>
+> Prisustvovali: 
+> > A.Omeragić, L.Kasunić, T.Peraković, K.Kozomara, J.Galić
+>
+> Teme sastanaka: 
+> > Zajednički rad na frontendu i bekendu
+
+13. sastanak
+> Datum: 23.1.2025.
+>
+> Trajanje: 2h
+>
+> Prisustvovali: 
+> > A.Omeragić, L.Kasunić, S.Perković, T.Peraković, K.Kozomara, J.Galić
+>
+> Teme sastanaka: 
+> > Zajednički rad na frontendu i bekendu, rad na dokumentaciji i prezentaciji
 
 # Tablica aktivnosti
 
