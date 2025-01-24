@@ -31,3 +31,4 @@
 | 1.3  | Dodan dijagram aktivnosti, ažurirana baza podataka| Sami Perković | 15.1.2024. |
 | 1.4  | Dodan dijagram komponenti | Sami Perković | 23.1.2024. |
 | 1.5  | Dodan dijagram razmještaja | Sami Perković | 24.1.2024. |
+| 1.6  | Napisan zaključak | Josip Rončević | 24.1.2024. |
