@@ -129,4 +129,5 @@
 
 # Dijagram pregleda promjena
 
-# Ključni izazovi i rješenja
+![Uploading Commits over time.png…]()
+
