@@ -183,23 +183,23 @@
 | Sekvencijski dijagrami                          | -              | -                   | -              | -             | -             | -            | -                   |
 | Opis ostalih zahtjeva                           | -              | -                   | 1              | -             | -             | -            | -                   |
 | Arhitektura i dizajn sustava                    | 1              | -                   | -              | 1,5             | 1,5             | -            | 2                   |
-| Baza podataka                                   | -              | -                   | -              | -             | 4             | -            | -                   |
+| Baza podataka                                   | -              | -                   | -              | -             | 6             | -            | -                   |
 | Dijagram razreda                                | 1              | -                   | -              | -             | -             | -            | -                   |
-| Dijagram stanja                                 | -              | -                   | -              | -             | -             | -            | -                   |
-| Dijagram aktivnosti                             | -              | -                   | -              | -             | -             | -            | -                   |
-| Dijagram komponenti                             | -              | -                   | -              | -             | -             | -            | -                   |
-| Korištene tehnologije i alati                   | -              | -                   | -              | -             | -             | -            | -                   |
-| Ispitivanje programskog rješenja                | -              | -                   | -              | -             | -             | -            | -                   |
-| Dijagram razmještaja                            | -              | -                   | -              | -             | -             | -            | -                   |
-| Upute za puštanje u pogon                       | -              | -                   | -              | -             | -             | -            | -                   |
-| Dnevnik sastajanja                              | -              | -                   | -              | -             | -             | -            | 1                   |
-| Zaključak i budući rad                          | -              | -                   | -              | -             | -             | -            | -                   |
+| Dijagram stanja                                 | -              | -                   | -              | -             | 3,5             | -            | -                   |
+| Dijagram aktivnosti                             | -              | -                   | -              | -             | 2,5             | -            | -                   |
+| Dijagram komponenti                             | -              | -                   | -              | -             | 2             | -            | -                   |
+| Korištene tehnologije i alati                   | -              | -                   | -              | -           | 0,5              |             | 0,5                   |
+| Ispitivanje programskog rješenja                | 6              | -                   | -              | -             | -             | -            | -                   |
+| Dijagram razmještaja                            | -              | -                   | -              | -             | 1             | -            | -                   |
+| Upute za puštanje u pogon                       | -              | -                   | -              | -             | -             | -            | 4                   |
+| Dnevnik sastajanja                              | -              | -                   | -              | -             | -             | -            | 2                   |
+| Zaključak i budući rad                          | -              | -                   | 2              | -             | -             | -            | -                   |
 | Popis literature                                | -            | -                   | -              | -             | -             | -            | 0,5                   |
-| Istraživanje informacija/tehnologija            | 8              | 6,5                 | 6,5            | 8             | 6,5           | 6            | 6                   |
-| Baza podataka                                   | -              | -                   | -              | -             | 7             | -            | -                   |
-| Backend                                         | 9,5            | -                 | -            | 8,5           | 1           | -          | -                 |
-| Frontend                                        | -            | 4,5                 | -            | -           | -           | 13          | -                |
-| Izgled aplikacije                               | -              | 7                   | -              | -             | -             | -            | -                   |
+| Istraživanje informacija/tehnologija            | 11,5              | 10                | 7,5            | 12             | 8,5           | 9            | 9                   |
+| Baza podataka                                   | -              | -                   | -              | -             | 8             | -            | -                   |
+| Backend                                         | 14,5            | -                 | -            | 16,5           | 4           | -          | 10                 |
+| Frontend                                        | -            | 9,5                 | -            | -           | -           | 18          | 10                |
+| Izgled aplikacije                               | -              | 10                   | -              | -             | -             | -            | -                   |
 | Puštanje u pogon                                | -              | -                   | -              | -             | -             | -            | 6                   |
 
 
