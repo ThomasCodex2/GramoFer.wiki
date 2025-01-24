@@ -129,5 +129,6 @@
 
 # Dijagram pregleda promjena
 
-![Uploading Commits over time.png…]()
+![Commits over time](https://github.com/user-attachments/assets/f389c9fb-bf28-4146-a712-739693b10ad7)
+
 
